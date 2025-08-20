@@ -1,0 +1,36 @@
+{
+  "embedding_model": {
+    "model": "text-embedding-3-large",
+    "dimensions": 3072,
+    "cost_per_1k": 0.00013,
+    "quality": "excellent",
+    "speed": "fast"
+  },
+  "documents_loaded": 28,
+  "total_characters": 1095130,
+  "file_stats": {
+    ".pdf": 0,
+    ".txt": 14,
+    ".md": 0,
+    ".docx": 0
+  },
+  "load_errors": [],
+  "documents_path": "./documents",
+  "chunk_strategy": "semantic-multi",
+  "vector_db_created": true,
+  "collection_name": "smart_docs",
+  "db_path": "rag_system\\database\\smart_docs_bf6ef5e7",
+  "content_hash": "bf6ef5e720d2492c407ae27edcfbb88c",
+  "documents_in_db": 6430,
+  "db_size_mb": 173.1983985900879,
+  "reranking_enabled": true,
+  "reranking_model": "gpt-4o-mini",
+  "created_at": "2025-08-20T21:27:49.367394",
+  "version": "3.0.0",
+  "features": {
+    "semantic_chunking": true,
+    "semantic_multi": true,
+    "gpt_reranking": true,
+    "adaptive_chunking": true
+  }
+}
